@@ -2,6 +2,9 @@ import "./globals.css";
 import type { Metadata, Viewport } from "next";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL || "https://onyx-detailing-xi.vercel.app",
+  ),
   title: {
     default: "Onyx Detailing | Mobile Car Detailing Studio",
     template: "%s | Onyx Detailing",

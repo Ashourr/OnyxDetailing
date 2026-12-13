@@ -1,0 +1,40 @@
+# Onyx Detailing
+
+> Onyx Detailing is a mobile auto detailing studio serving Phoenix, Scottsdale, Tempe, Mesa, Chandler, Glendale, Peoria, and Gilbert, Arizona. We bring spot-free water, power, shade, and shop-grade detailing directly to your driveway or workplace.
+
+## Languages
+
+- [English](https://onyx-detailing-xi.vercel.app/en): Primary English website
+- [Arabic](https://onyx-detailing-xi.vercel.app/ar): Arabic (RTL) website
+
+## Core Pages
+
+- [Home](https://onyx-detailing-xi.vercel.app/en): Overview of mobile car detailing services, packages, results, coverage area, and booking
+- [Services](https://onyx-detailing-xi.vercel.app/en/services): Full catalog of mobile detailing services
+- [Pricing](https://onyx-detailing-xi.vercel.app/en/pricing): Transparent sedan and SUV detailing packages and add-ons
+- [Before & After Gallery](https://onyx-detailing-xi.vercel.app/en/gallery): Real client vehicle transformations
+- [About](https://onyx-detailing-xi.vercel.app/en/about): Our Phoenix mobile studio story and standards
+- [Blog](https://onyx-detailing-xi.vercel.app/en/blog): Arizona car care guides and paint protection tips
+- [Book / Contact](https://onyx-detailing-xi.vercel.app/en/contact): Online appointment booking form and phone contact
+
+## Services
+
+- [Exterior Detail](https://onyx-detailing-xi.vercel.app/en/services/exterior-detail): Hand wash, clay bar decontamination, and paint sealant (from $89)
+- [Interior Deep Clean](https://onyx-detailing-xi.vercel.app/en/services/interior-deep-clean): Steam sanitization, upholstery extraction, leather conditioning, and odor removal (from $129)
+- [Full Detail](https://onyx-detailing-xi.vercel.app/en/services/full-detail): Complete interior and exterior restoration (from $189)
+- [Ceramic Coating](https://onyx-detailing-xi.vercel.app/en/services/ceramic-coating): Long-term UV and hydrophobic paint protection (from $699)
+- [Paint Correction](https://onyx-detailing-xi.vercel.app/en/services/paint-correction): Machine polishing to remove swirl marks, haze, and oxidation (from $349)
+- [Engine Bay & Extras](https://onyx-detailing-xi.vercel.app/en/services/engine-bay-and-extras): Safe engine bay degreasing and dressing (from $49)
+
+## Car Care Guides
+
+- [How Often Should You Detail Your Car in Arizona?](https://onyx-detailing-xi.vercel.app/en/blog/how-often-should-you-detail-your-car-in-arizona)
+- [Ceramic Coating vs. Wax: What the Difference Really Is](https://onyx-detailing-xi.vercel.app/en/blog/ceramic-coating-vs-wax-what-the-difference-really-is)
+- [5 Habits That Quietly Ruin Your Paint](https://onyx-detailing-xi.vercel.app/en/blog/5-habits-that-quietly-ruin-your-paint)
+- [What to Expect From Your First Mobile Detail](https://onyx-detailing-xi.vercel.app/en/blog/what-to-expect-from-your-first-mobile-detail)
+
+## Contact
+
+- Phone: (555) 013-2460
+- Email: hello@onyxdetailing.com
+- Service Area: Phoenix Metro, AZ (Phoenix, Scottsdale, Tempe, Mesa, Chandler, Glendale, Peoria, Gilbert)
