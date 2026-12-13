@@ -1,0 +1,342 @@
+@import "tailwindcss";
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+/* =========================================
+   Light theme (Porcelain & Slate Luxury)
+   ========================================= */
+:root,
+[data-theme="light"] {
+  --background: #f5f7fa;
+  --foreground: #0c1116;
+
+  --onyx-bg: #f5f7fa;
+  --onyx-surface: #ffffff;
+  --onyx-surface-elevated: #eef2f6;
+  --onyx-text-primary: #0b1015;
+  --onyx-text-muted: #52606d;
+  --onyx-border: rgba(11, 16, 21, 0.1);
+  --onyx-phone-bg: rgba(11, 16, 21, 0.045);
+  --onyx-icon: #0891b2;
+  --onyx-primary-bg: #0891b2;
+  --onyx-primary-text: #ffffff;
+  --onyx-glow: rgba(8, 145, 178, 0.18);
+  --onyx-card-shadow: 0 12px 32px -12px rgba(11, 16, 21, 0.08);
+  --onyx-grid-line: rgba(11, 16, 21, 0.045);
+}
+
+/* =========================================
+   Dark theme (Onyx Obsidian Studio)
+   ========================================= */
+[data-theme="dark"] {
+  --background: #080a0d;
+  --foreground: #f2f5f7;
+
+  --onyx-bg: #080a0d;
+  --onyx-surface: #0f1318;
+  --onyx-surface-elevated: #161c24;
+  --onyx-text-primary: #f2f5f7;
+  --onyx-text-muted: #98a2ae;
+  --onyx-border: rgba(255, 255, 255, 0.11);
+  --onyx-phone-bg: rgba(255, 255, 255, 0.045);
+  --onyx-icon: #22d3ee;
+  --onyx-primary-bg: #22d3ee;
+  --onyx-primary-text: #061217;
+  --onyx-glow: rgba(34, 211, 238, 0.22);
+  --onyx-card-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.65);
+  --onyx-grid-line: rgba(255, 255, 255, 0.035);
+}
+
+/* System fallback before JS sets data-theme */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --background: #080a0d;
+    --foreground: #f2f5f7;
+
+    --onyx-bg: #080a0d;
+    --onyx-surface: #0f1318;
+    --onyx-surface-elevated: #161c24;
+    --onyx-text-primary: #f2f5f7;
+    --onyx-text-muted: #98a2ae;
+    --onyx-border: rgba(255, 255, 255, 0.11);
+    --onyx-phone-bg: rgba(255, 255, 255, 0.045);
+    --onyx-icon: #22d3ee;
+    --onyx-primary-bg: #22d3ee;
+    --onyx-primary-text: #061217;
+    --onyx-glow: rgba(34, 211, 238, 0.22);
+    --onyx-card-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.65);
+    --onyx-grid-line: rgba(255, 255, 255, 0.035);
+  }
+}
+
+/* =========================================
+   Tailwind v4 theme bridge
+   ========================================= */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-onyx-bg: var(--onyx-bg);
+  --color-onyx-surface: var(--onyx-surface);
+  --color-onyx-elevated: var(--onyx-surface-elevated);
+  --color-onyx-text: var(--onyx-text-primary);
+  --color-onyx-muted: var(--onyx-text-muted);
+  --color-onyx-border: var(--onyx-border);
+  --color-onyx-phone: var(--onyx-phone-bg);
+  --color-onyx-icon: var(--onyx-icon);
+  --color-onyx-primary: var(--onyx-primary-bg);
+  --color-onyx-primary-text: var(--onyx-primary-text);
+
+  --font-sans: var(--font-active, var(--font-jakarta), system-ui, sans-serif);
+}
+
+/* =========================================
+   Base Styles
+   ========================================= */
+html {
+  scroll-behavior: smooth;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+html,
+body {
+  background-color: var(--onyx-bg);
+  color: var(--onyx-text-primary);
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-active, system-ui, -apple-system, sans-serif);
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+* {
+  border-color: var(--onyx-border);
+}
+
+::selection {
+  background-color: color-mix(in srgb, var(--onyx-icon) 28%, transparent);
+  color: var(--onyx-text-primary);
+}
+
+/* =========================================
+   Subtle Surface & Grid Utilities
+   ========================================= */
+.bg-onyx-grid {
+  background-image:
+    linear-gradient(to right, var(--onyx-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--onyx-grid-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.onyx-card {
+  background-color: var(--onyx-surface);
+  border: 1px solid var(--onyx-border);
+  box-shadow: var(--onyx-card-shadow);
+}
+
+/* Defer layout/paint of offscreen sections to slash initial main-thread work */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 700px;
+}
+
+/* =========================================
+   GPU-Composited Scroll Reveal
+   ========================================= */
+.reveal-base {
+  transition:
+    opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-hidden {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+}
+
+.reveal-hidden-scale {
+  opacity: 0;
+  transform: scale(0.96);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* =========================================
+   Animations (Marquee, Radar, Shimmer)
+   ========================================= */
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-scroll-reverse {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes marquee-scroll-rtl {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(50%, 0, 0);
+  }
+}
+
+.animate-ticker {
+  animation: marquee-scroll 34s linear infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.animate-ticker-rtl {
+  animation: marquee-scroll-rtl 34s linear infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.animate-marquee {
+  animation: marquee-scroll 55s linear infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.animate-marquee-reverse {
+  animation: marquee-scroll-reverse 55s linear infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+@keyframes radar-pulse {
+  0% {
+    transform: scale(0.45);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(2.35);
+    opacity: 0;
+  }
+}
+
+@keyframes radar-sweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes onyx-shimmer-slide {
+  from {
+    transform: translate3d(-100%, 0, 0);
+  }
+  to {
+    transform: translate3d(100%, 0, 0);
+  }
+}
+
+@keyframes onyx-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes onyx-loading-bar {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+  }
+  50% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(100%, 0, 0);
+  }
+}
+
+.animate-radar-pulse {
+  animation: radar-pulse 3.2s ease-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-radar-sweep {
+  animation: radar-sweep 6.5s linear infinite;
+  will-change: transform;
+}
+
+.animate-onyx-orbit {
+  animation: onyx-orbit 1.4s cubic-bezier(0.55, 0.15, 0.45, 0.85) infinite;
+  will-change: transform;
+}
+
+.animate-onyx-loading-bar {
+  animation: onyx-loading-bar 1.6s ease-in-out infinite;
+  will-change: transform;
+}
+
+.onyx-skeleton {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--onyx-surface);
+}
+
+.onyx-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--onyx-surface-elevated) 50%,
+    transparent 100%
+  );
+  animation: onyx-shimmer-slide 1.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ticker,
+  .animate-ticker-rtl,
+  .animate-marquee,
+  .animate-marquee-reverse,
+  .animate-radar-pulse,
+  .animate-radar-sweep,
+  .onyx-skeleton::after {
+    animation: none;
+  }
+
+  .reveal-base,
+  .reveal-hidden,
+  .reveal-hidden-scale {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* =========================================
+   Reusable Form Inputs
+   ========================================= */
+@layer components {
+  .input {
+    @apply w-full px-4 py-3 rounded-xl border border-onyx-border bg-onyx-bg text-onyx-text placeholder:text-onyx-muted/60 focus:outline-none focus:border-onyx-icon focus:ring-2 focus:ring-onyx-icon/20 transition-all;
+  }
+}

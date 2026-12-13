@@ -1,0 +1,763 @@
+{
+  "splashscreen": {
+    "welcome": "Welcome to My Website",
+    "iAm": "I am",
+    "name": "Mohammed Ashour",
+    "title": "Front-End Web Developer",
+    "error": "Error loading data"
+  },
+  "LocaleSwitcher": {
+    "english": "En",
+    "arabic": "Ar"
+  },
+  "navbar": {
+    "home": "Home",
+    "services": "Services",
+    "pricing": "Pricing",
+    "gallery": "Gallery",
+    "about": "About",
+    "blog": "Blog",
+    "contactUs": "Contact Us",
+    "bookNow": "Book Now",
+    "logoAlt": "Onyx Logo"
+  },
+  "hero": {
+    "eyebrow": "Mobile detailing · Phoenix, AZ",
+    "title": "Car detailing in Phoenix, done right in your driveway.",
+    "description": "Onyx brings the full detail studio to your home or office. Water, power, and shade included. Satisfaction guaranteed on every visit, since 2019.",
+    "bookLabel": "Book a detail",
+    "callLabel": "Call (555) 013-2460",
+    "ratingLabel": "4.9 from 1,200+ Phoenix drivers",
+    "imageAlt": "Car detailing in Phoenix",
+    "badgeTitle": "Self-Contained Mobile Studio",
+    "badgeSubtitle": "Water & power onboard · Guaranteed"
+  },
+  "trustTicker": {
+    "insured": "Fully insured",
+    "rating": "4.9 rating on Google",
+    "comeToYou": "We come to you",
+    "waterPower": "Water and power included",
+    "satisfaction": "Satisfaction guarantee",
+    "ceramic": "Ceramic certified"
+  },
+  "services": {
+    "eyebrow": "01 / Services",
+    "title": "Every service your car actually needs.",
+    "description": "One crew, one standard, every visit. Tap a service for what is included and honest pricing.",
+    "exterior": {
+      "title": "Exterior Detail",
+      "description": "Foam wash, clay bar, wheels, tires, and a hand-applied sealant. The outside of your car, brought back to bright."
+    },
+    "interior": {
+      "title": "Interior Deep Clean",
+      "description": "Every surface inside the cabin, vacuumed, steamed, brushed, and conditioned. It feels like a new car because it basically is one."
+    },
+    "full": {
+      "title": "Full Detail",
+      "description": "The complete package. Exterior detail plus interior deep clean in one visit, with months of protection layered on top."
+    },
+    "ceramic": {
+      "title": "Ceramic Coating",
+      "description": "Professional-grade ceramic protection that keeps paint glossy and easy to wash for years, not weeks."
+    },
+    "paint": {
+      "title": "Paint Correction",
+      "description": "Machine polishing that removes swirl marks, light scratches, and oxidation before they become permanent."
+    },
+    "engine": {
+      "title": "Engine Bay and Extras",
+      "description": "Engine bay cleaning, headlight restoration, pet hair removal, and odor treatment. The small jobs that make a big difference."
+    }
+  },
+  "servicesPage": {
+    "header": {
+      "eyebrow": "Services",
+      "title": "Detailing services, priced honestly.",
+      "description": "Every service below happens at your home or office, with our water and our power. Prices start at the sedan rate and scale with vehicle size."
+    },
+    "fromLabel": "From",
+    "items": {
+      "exterior": {
+        "title": "Exterior Detail",
+        "description": "Foam wash, clay bar, wheels, tires, and a hand-applied sealant. The outside of your car, brought back to bright.",
+        "duration": "2 to 3 hours"
+      },
+      "interior": {
+        "title": "Interior Deep Clean",
+        "description": "Every surface inside the cabin, vacuumed, steamed, brushed, and conditioned. It feels like a new car because it basically is one.",
+        "duration": "2 to 4 hours"
+      },
+      "full": {
+        "title": "Full Detail",
+        "description": "The complete package. Exterior detail plus interior deep clean in one visit, with months of protection layered on top.",
+        "duration": "4 to 6 hours"
+      },
+      "ceramic": {
+        "title": "Ceramic Coating",
+        "description": "Professional-grade ceramic protection that keeps paint glossy and easy to wash for years, not weeks.",
+        "duration": "1 to 2 days"
+      },
+      "paint": {
+        "title": "Paint Correction",
+        "description": "Machine polishing that removes swirl marks, light scratches, and oxidation before they become permanent.",
+        "duration": "1 day"
+      },
+      "engine": {
+        "title": "Engine Bay and Extras",
+        "description": "Engine bay cleaning, headlight restoration, pet hair removal, and odor treatment. The small jobs that make a big difference.",
+        "duration": "1 hour"
+      }
+    }
+  },
+  "serviceDetail": {
+    "eyebrow": "Service",
+    "fromLabel": "From",
+    "bookThisService": "Book this service",
+    "allServices": "All services",
+    "includedTitle": "What is included",
+    "startsAt": "Starts at",
+    "typicalTime": "Typical time",
+    "where": "Where",
+    "whereValue": "Your driveway",
+    "bookAVisit": "Book a visit",
+    "ctaTitle": "Ready when you are.",
+    "ctaDescription": "Book online in two minutes, or call and talk to the crew who will actually work on your car.",
+    "bookOnline": "Book online",
+    "callCrew": "Call the crew",
+    "items": {
+      "exterior": {
+        "title": "Exterior Detail",
+        "description": "Foam wash, clay bar, wheels, tires, and a hand-applied sealant. The outside of your car, brought back to bright.",
+        "duration": "2 to 3 hours",
+        "body": [
+          "Foam wash, clay bar, wheels, tires, and a hand-applied sealant. The outside of your car, brought back to bright."
+        ],
+        "included": [
+          "Foam hand wash and dry",
+          "Clay bar treatment",
+          "Wheels and tires deep-cleaned",
+          "Hand-applied paint sealant",
+          "Glass cleaned inside and out"
+        ]
+      },
+      "interior": {
+        "title": "Interior Deep Clean",
+        "description": "Every surface inside the cabin, vacuumed, steamed, brushed, and conditioned. It feels like a new car because it basically is one.",
+        "duration": "2 to 4 hours",
+        "body": [
+          "Interiors collect more grime than most people want to know about: coffee, sunscreen, pet hair, crumbs in seat rails, dust in every vent. A deep clean resets all of it.",
+          "We vacuum everything, including under seats and inside the trunk, then steam-clean hard surfaces and shampoo carpets and mats. Leather gets cleaned and conditioned so it stays soft instead of cracking in the Arizona heat. Glass comes out streak-free, and we finish with an odor treatment if the cabin needs one.",
+          "Kids, dogs, daily commutes: whatever happened in there, we have seen worse."
+        ],
+        "included": [
+          "Full vacuum including trunk and seat rails",
+          "Steam clean on hard surfaces",
+          "Carpet and upholstery shampoo",
+          "Leather cleaned and conditioned",
+          "Interior glass and trim finished"
+        ]
+      },
+      "full": {
+        "title": "Full Detail",
+        "description": "The complete package. Exterior detail plus interior deep clean in one visit, with months of protection layered on top.",
+        "duration": "4 to 6 hours",
+        "body": [
+          "The complete package. Exterior detail plus interior deep clean in one visit, with months of protection layered on top."
+        ],
+        "included": [
+          "Everything in Exterior Detail",
+          "Everything in Interior Deep Clean",
+          "Engine bay wipe-down",
+          "Door jambs and fuel cap cleaned",
+          "Longer-lasting paint sealant"
+        ]
+      },
+      "ceramic": {
+        "title": "Ceramic Coating",
+        "description": "Professional-grade ceramic protection that keeps paint glossy and easy to wash for years, not weeks.",
+        "duration": "1 to 2 days",
+        "body": [
+          "Professional-grade ceramic protection that keeps paint glossy and easy to wash for years, not weeks."
+        ],
+        "included": [
+          "Full paint decontamination",
+          "One-step polish included",
+          "Professional-grade ceramic coating",
+          "2-year durability",
+          "UV and water protection"
+        ]
+      },
+      "paint": {
+        "title": "Paint Correction",
+        "description": "Machine polishing that removes swirl marks, light scratches, and oxidation before they become permanent.",
+        "duration": "1 day",
+        "body": [
+          "Machine polishing that removes swirl marks, light scratches, and oxidation before they become permanent."
+        ],
+        "included": [
+          "Paint depth measurement",
+          "Test panel before full pass",
+          "Machine polishing (1–2 stages)",
+          "Swirl marks and light scratches removed",
+          "Gloss enhancement"
+        ]
+      },
+      "engine": {
+        "title": "Engine Bay and Extras",
+        "description": "Engine bay cleaning, headlight restoration, pet hair removal, and odor treatment. The small jobs that make a big difference.",
+        "duration": "1 hour",
+        "body": [
+          "Engine bay cleaning, headlight restoration, pet hair removal, and odor treatment. The small jobs that make a big difference."
+        ],
+        "included": [
+          "Engine bay degreased and dressed",
+          "Headlight restoration",
+          "Pet hair removal",
+          "Odor treatment (ozone)",
+          "Bug and tar removal"
+        ]
+      }
+    }
+  },
+  "results": {
+    "eyebrow": "02 / Results",
+    "title": "Drag the line. See the difference.",
+    "description": "Real cars from real Phoenix driveways. No studio lighting, no tricks.",
+    "before": "Before",
+    "after": "After",
+    "galleryCta": "See the gallery",
+    "mercedes": {
+      "car": "Black Mercedes CLS",
+      "service": "Full Detail"
+    },
+    "porsche": {
+      "car": "Red Porsche Cayman",
+      "service": "Exterior Detail"
+    }
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Honest prices, by vehicle size.",
+    "description": "No hidden travel fees, no upsell on the driveway. Pick your vehicle size and the prices below update.",
+    "toggle": {
+      "sedan": "Sedan and coupe",
+      "suv": "SUV and truck"
+    },
+    "mostBooked": "Most booked",
+    "wash": {
+      "title": "Maintenance Wash",
+      "priceUnit": "per visit",
+      "cta": "Book a wash",
+      "features": [
+        "Foam hand wash and dry",
+        "Wheels and tires dressed",
+        "Interior vacuum and wipe-down",
+        "Glass inside and out",
+        "Great on a monthly schedule"
+      ]
+    },
+    "full": {
+      "title": "Full Detail",
+      "priceUnit": "per visit",
+      "cta": "Book the full detail",
+      "features": [
+        "Everything in Maintenance Wash",
+        "Clay bar and paint sealant",
+        "Interior steam and shampoo",
+        "Leather cleaned and conditioned",
+        "Engine bay wipe-down included"
+      ]
+    },
+    "ceramic": {
+      "title": "Ceramic Coating",
+      "priceUnit": "per visit",
+      "cta": "Get a ceramic quote",
+      "features": [
+        "Machine polish preparation",
+        "Professional ceramic coating",
+        "Years of UV and water protection",
+        "Dramatically easier wash days",
+        "Two-week follow-up included"
+      ]
+    },
+    "addons": {
+      "eyebrow": "Add-ons",
+      "title": "Bolt these onto any visit.",
+      "items": {
+        "petHair": { "label": "Pet hair removal", "price": "$39" },
+        "headlight": { "label": "Headlight restoration", "price": "$79" },
+        "engineBay": { "label": "Engine bay detail", "price": "$49" },
+        "odor": { "label": "Odor and smoke treatment", "price": "$59" },
+        "ozone": { "label": "Interior ozone refresh", "price": "$45" },
+        "wheelCeramic": { "label": "Wheel ceramic coat", "price": "$99" }
+      }
+    },
+    "cta": {
+      "title": "Not sure which package fits?",
+      "description": "Send a photo of your car and we will tell you honestly what it needs, and what it does not.",
+      "button": "Ask the crew"
+    }
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "Before and after, on real driveways.",
+    "description": "Drag the line on any card. Every photo is from an actual Phoenix visit, shot on a phone like a normal person.",
+    "before": "Before",
+    "after": "After",
+    "items": {
+      "classic": {
+        "car": "Classic Black Coupe",
+        "service": "Machine polish on decades-old paint"
+      },
+      "mercedes": {
+        "car": "Black Mercedes CLS",
+        "service": "Two-stage correction and sealant"
+      },
+      "porsche": {
+        "car": "Red Porsche Cayman",
+        "service": "Foam wash, clay bar, and sealant"
+      },
+      "hatchback": {
+        "car": "White Hatchback",
+        "service": "Polish prep and ceramic coat"
+      },
+      "escalade": {
+        "car": "Black Cadillac Escalade",
+        "service": "Steam, shampoo, and leather care"
+      },
+      "p911": {
+        "car": "Black Porsche 911",
+        "service": "Complete reset before summer"
+      }
+    }
+  },
+  "why": {
+    "eyebrow": "04 / Why Onyx",
+    "title": "Shop-quality detailing, without the shop.",
+    "description": "Dropping your car somewhere for a day is a chore. So we removed the somewhere. Our van carries water, power, and every product we use, and the same two-person crew handles your car every visit.",
+    "imageAlt": "Onyx detailing crew working on a car",
+    "features": {
+      "home": "We come to your home or office",
+      "water": "Water and power included, nothing needed from you",
+      "licensed": "Licensed, insured, and background-checked crew",
+      "approval": "Walkaround approval before you pay a dollar"
+    },
+    "stats": {
+      "cars": { "value": "1,200+", "label": "cars detailed" },
+      "years": { "value": "6", "label": "years in Phoenix" },
+      "rating": { "value": "4.9", "label": "average rating" }
+    },
+    "cta": "Book a detail"
+  },
+  "process": {
+    "eyebrow": "05 / How it works",
+    "title": "Four steps, zero hassle.",
+    "cta": "Book a detail",
+    "steps": {
+      "01": {
+        "title": "Book online",
+        "description": "Pick a package and a time window. Two minutes, no phone tag, no deposit."
+      },
+      "02": {
+        "title": "We arrive",
+        "description": "Text updates on the way. We set up in your driveway with our own water and power."
+      },
+      "03": {
+        "title": "We detail",
+        "description": "The full treatment, panel by panel, while you get on with your day."
+      },
+      "04": {
+        "title": "Walkaround",
+        "description": "You inspect the work with us. Payment happens only when you are happy."
+      }
+    }
+  },
+  "testimonials": {
+    "eyebrow": "06 / Reviews",
+    "title": "Phoenix drivers keep coming back.",
+    "marcus": {
+      "name": "Marcus T.",
+      "car": "2021 Tesla Model 3",
+      "text": "Booked the full detail while I worked from home. Walked out at 4pm and genuinely did a double take in the driveway. The interior has not looked like this since the dealership."
+    },
+    "alyssa": {
+      "name": "Alyssa R.",
+      "car": "2019 Honda CR-V",
+      "text": "Two dogs and a toddler. I was embarrassed to even show them the back seat. Zero judgment, and every last hair is gone. Worth every dollar."
+    },
+    "dev": {
+      "name": "Dev P.",
+      "car": "2020 BMW M340i",
+      "text": "The swirl marks from years of gas station washes are completely gone. They showed me a test panel first so I knew exactly what I was paying for."
+    },
+    "sarah": {
+      "name": "Sarah K.",
+      "car": "2022 Mazda CX-5",
+      "text": "Ceramic coated in March. It is August in Phoenix and the car still beads water like day one. Wash days went from an hour to fifteen minutes."
+    },
+    "james": {
+      "name": "James O.",
+      "car": "2018 F-150",
+      "text": "They text you when they are on the way, show up when they say, and the car looks better than the day I bought it. That is the whole review."
+    },
+    "nina": {
+      "name": "Nina V.",
+      "car": "2016 Accord",
+      "text": "My headlights were so cloudy I failed to notice how bad night driving had gotten. Twenty minutes of restoration and it is like someone turned the brights on."
+    },
+    "robert": {
+      "name": "Robert C.",
+      "car": "Fleet of 5",
+      "text": "I manage a small sales fleet and they keep all five cars on a monthly schedule. Same crew, same standard, zero chasing. Easiest vendor I work with."
+    },
+    "priya": {
+      "name": "Priya S.",
+      "car": "2014 Camry",
+      "text": "Got my mom's old Camry detailed before selling it. It sold in two days, over asking. The detail paid for itself about six times over."
+    }
+  },
+  "area": {
+    "eyebrow": "07 / Service area",
+    "title": "We cover the whole valley.",
+    "description": "Outside these cities? Call us anyway. If the drive is reasonable, we usually say yes.",
+    "features": {
+      "noFees": "No travel fees anywhere in the valley",
+      "availability": "Same-week slots in every city below"
+    },
+    "cities": {
+      "phoenix": "Phoenix",
+      "scottsdale": "Scottsdale",
+      "peoria": "Peoria",
+      "glendale": "Glendale",
+      "tempe": "Tempe",
+      "mesa": "Mesa",
+      "chandler": "Chandler",
+      "gilbert": "Gilbert"
+    }
+  },
+  "faq": {
+    "eyebrow": "08 / Questions",
+    "title": "Asked before every first booking.",
+    "time": {
+      "question": "How long does a detail take?",
+      "answer": "Maintenance wash is about 45 minutes. A full detail takes 3 to 4 hours. Ceramic coating needs the car with us for a full day. We will tell you the exact window when you book."
+    },
+    "water": {
+      "question": "Do I need to provide water or power?",
+      "answer": "No. Our van carries its own water tank and generator. You do not need to do anything except leave us a little space in the driveway."
+    },
+    "rain": {
+      "question": "What if it rains?",
+      "answer": "If rain is forecasted for your time window, we text you the night before to reschedule at no charge. In Phoenix it is rare, but we would rather move you than rush the work."
+    },
+    "ceramic": {
+      "question": "Is ceramic coating worth it in Arizona?",
+      "answer": "Yes. The UV and heat here are brutal on paint. A quality ceramic coat keeps the clear coat from oxidizing and makes weekly washes much easier. We only use products rated for desert conditions."
+    },
+    "payment": {
+      "question": "How do I pay?",
+      "answer": "Card or cash, after the walkaround. We do not take deposits or prepayments. You only pay when you have seen the finished car and you are happy with it."
+    }
+  },
+  "blog": {
+    "eyebrow": "Advice",
+    "title": "Keep it clean between visits.",
+    "description": "Straight answers about paint, interiors, and the Arizona sun, from the crew that deals with all three daily.",
+    "allAdvice": "All advice",
+    "backToBlog": "Back to all articles",
+    "readMore": "Read article",
+    "readTime": "{minutes} min read",
+    "ctaTitle": "Ready to bring back that showroom gloss?",
+    "ctaDescription": "Book a mobile detail at your home or office — we bring our own water and power.",
+    "ctaButton": "Book your visit",
+    "items": {
+      "schedule": {
+        "title": "How often should you detail your car in Arizona?",
+        "description": "Phoenix sun is brutal on paint and interiors. Here is a realistic maintenance schedule that keeps your car protected without overpaying.",
+        "content": [
+          {
+            "type": "p",
+            "text": "In mild climates, an occasional wash is enough. In Phoenix, intense UV rays, fine desert dust, and summer heat above 110°F accelerate clear-coat oxidation and dry out leather twice as fast."
+          },
+          { "type": "h2", "text": "Maintenance wash: every 2 to 4 weeks" },
+          {
+            "type": "p",
+            "text": "A safe foam hand wash removes abrasive desert dust and road film before it bonds to the clear coat or turns into swirl marks."
+          },
+          {
+            "type": "h2",
+            "text": "Sealant & interior conditioning: every 3 to 4 months"
+          },
+          {
+            "type": "p",
+            "text": "Traditional paint sealants break down under desert UV in roughly three months. Reapplying protection and conditioning leather prevents cracking and fading."
+          },
+          { "type": "h2", "text": "Full deep detail: twice a year" },
+          {
+            "type": "p",
+            "text": "Once before summer peaks and once after monsoon season. If your vehicle is ceramic coated, a light semi-annual decon wash keeps the coating performing like day one."
+          }
+        ]
+      },
+      "ceramic": {
+        "title": "Ceramic coating vs wax: what the difference really is",
+        "description": "One lasts weeks, the other lasts years. A plain-English breakdown of what you are actually paying for.",
+        "content": [
+          {
+            "type": "p",
+            "text": "Both add gloss and make water bead off your paint, but how they bond and how long they survive Arizona heat are worlds apart."
+          },
+          { "type": "h2", "text": "Traditional wax & polymer sealants" },
+          {
+            "type": "p",
+            "text": "Wax sits on top of the clear coat and delivers a warm shine, yet desert temperatures quickly melt it away—typically lasting 4 to 8 weeks in Phoenix."
+          },
+          { "type": "h2", "text": "Professional ceramic coating" },
+          {
+            "type": "p",
+            "text": "A true SiO2 ceramic coating bonds chemically with your clear coat, forming a hydrophobic, UV-resistant shield that lasts 2 to 5+ years with simple hand washes."
+          },
+          { "type": "h2", "text": "Which one makes sense for you?" },
+          {
+            "type": "p",
+            "text": "If you plan to keep your car for years and want effortless wash days with deep glass-like gloss, ceramic coating pays off. If you prefer a lower upfront cost, a Full Detail with sealant is the smart pick."
+          }
+        ]
+      },
+      "habits": {
+        "title": "5 habits that quietly ruin your paint",
+        "description": "Most paint damage does not come from accidents. It comes from routines that feel harmless. Here are the five we see most.",
+        "content": [
+          {
+            "type": "p",
+            "text": "Almost every swirled, dull, or etched paint job we correct traces back to the same handful of habits."
+          },
+          { "type": "h2", "text": "1. Automatic brush washes" },
+          {
+            "type": "p",
+            "text": "Those spinning brushes carry grit from every car before yours. They are the single biggest source of swirl marks we see."
+          },
+          { "type": "h2", "text": "2. One bucket and an old sponge" },
+          {
+            "type": "p",
+            "text": "Washing with a single bucket grinds the dirt you just removed straight back into the paint. Two buckets and a proper mitt fix this for ten dollars."
+          },
+          { "type": "h2", "text": "3. Letting bird droppings sit" },
+          {
+            "type": "p",
+            "text": "Droppings are acidic and etch clear coat in hours, especially in summer heat. Carry a quick detailer and a microfiber in the trunk."
+          },
+          { "type": "h2", "text": "4. Drying with whatever is around" },
+          {
+            "type": "p",
+            "text": "Bath towels and paper towels scratch. Only microfiber should ever touch paint."
+          },
+          { "type": "h2", "text": "5. Parking under trees for shade" },
+          {
+            "type": "p",
+            "text": "Sap, droppings, and pollen cost more than the shade saves. In Phoenix, a windshield sunshade beats a tree every time."
+          }
+        ]
+      },
+      "firstDetail": {
+        "title": "What to expect from your first mobile detail",
+        "description": "Never booked a mobile detail before? Here is exactly how a visit works, from the text before we arrive to the final walkaround.",
+        "content": [
+          {
+            "type": "p",
+            "text": "Having a full detailing studio pull up to your driveway feels effortless once you try it. Here is how a typical Onyx appointment unfolds."
+          },
+          { "type": "h2", "text": "20 minutes before arrival" },
+          {
+            "type": "p",
+            "text": "We text you an on-the-way update so there is zero guesswork. All we need is room to park near your vehicle and access to the keys."
+          },
+          { "type": "h2", "text": "Self-contained studio setup" },
+          {
+            "type": "p",
+            "text": "Our van carries deionized water, quiet power, and pop-up shade when needed. We do a quick pre-inspection with you so any trouble spots get extra focus."
+          },
+          { "type": "h2", "text": "Final walkaround before you pay" },
+          {
+            "type": "p",
+            "text": "When we finish, we walk around the vehicle together inside and out. You only pay once you inspect the results and are 100% thrilled."
+          }
+        ]
+      }
+    }
+  },
+  "finalCta": {
+    "title": "Your car misses being clean.",
+    "description": "Book a mobile detail today. We come to you, anywhere in the Phoenix metro, usually within the week.",
+    "bookLabel": "Book a detail",
+    "phoneLabel": "(555) 013-2460"
+  },
+  "booking": {
+    "labels": {
+      "name": "Your name",
+      "phone": "Phone",
+      "vehicle": "Vehicle",
+      "size": "Vehicle size",
+      "service": "Service"
+    },
+    "placeholders": {
+      "name": "Jordan Rivera",
+      "phone": "(555) 000-0000",
+      "vehicle": "2021 Honda CR-V"
+    },
+    "sizes": {
+      "sedan": "Sedan or coupe",
+      "suv": "SUV or truck",
+      "oversized": "Oversized or lifted"
+    },
+    "services": {
+      "maintenance-wash": "Maintenance Wash",
+      "exterior-detail": "Exterior Detail",
+      "interior-deep-clean": "Interior Deep Clean",
+      "full-detail": "Full Detail",
+      "ceramic-coating": "Ceramic Coating",
+      "paint-correction": "Paint Correction",
+      "not-sure": "Not sure yet"
+    },
+    "submit": "Request my booking",
+    "submitting": "Sending...",
+    "successTitle": "Booking received",
+    "successMessage": "We'll reach out shortly to confirm your time. Thanks for choosing Onyx!",
+    "bookAnother": "Book another service",
+    "errorMessage": "Something went wrong sending your request. Please try again or call us directly.",
+    "info": {
+      "fasterByPhone": "Faster by phone",
+      "hoursLabel": "Hours",
+      "hours": {
+        "weekdays": "Mon to Fri: 8am to 6pm",
+        "saturday": "Saturday: 8am to 4pm",
+        "sunday": "Sunday: closed"
+      },
+      "texting": "Prefer texting? Send a photo of your car to the number above and we will reply with an honest recommendation and a price."
+    }
+  },
+  "footer": {
+    "brand": {
+      "main": "Onyx",
+      "sub": "Detailing"
+    },
+    "description": "Mobile car detailing across the Phoenix metro. We bring the water, the power, and the shine. You keep your Saturday.",
+    "location": "Phoenix, AZ and surrounding cities",
+    "pages": "Pages",
+    "links": {
+      "home": "Home",
+      "services": "Services",
+      "pricing": "Pricing",
+      "gallery": "Gallery",
+      "about": "About",
+      "blog": "Blog",
+      "contact": "Contact"
+    },
+    "servicesLabel": "Services",
+    "services": {
+      "exterior": "Exterior Detail",
+      "interior": "Interior Deep Clean",
+      "full": "Full Detail",
+      "ceramic": "Ceramic Coating",
+      "paint": "Paint Correction",
+      "engine": "Engine Bay and Extras"
+    },
+    "hoursLabel": "Hours",
+    "hours": {
+      "weekdays": "Mon to Fri: 8am to 6pm",
+      "saturday": "Saturday: 8am to 4pm",
+      "sunday": "Sunday: closed"
+    },
+    "bookCta": "Book a detail",
+    "copyright": "© 2026 Onyx Mobile Detailing. All rights reserved.",
+    "tagline": "Serving the Phoenix metro since 2019"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Book your detail.",
+    "description": "Tell us about the car and we will text you back with times, usually within the hour during business hours.",
+    "labels": {
+      "name": "Your name",
+      "phone": "Phone",
+      "vehicle": "Vehicle",
+      "size": "Vehicle size",
+      "service": "Service"
+    },
+    "placeholders": {
+      "name": "Jordan Rivera",
+      "phone": "(555) 000-0000",
+      "vehicle": "2021 Honda CR-V"
+    },
+    "sizes": {
+      "sedan": "Sedan or coupe",
+      "suv": "SUV or truck",
+      "oversized": "Oversized or lifted"
+    },
+    "services": {
+      "maintenance-wash": "Maintenance Wash",
+      "exterior-detail": "Exterior Detail",
+      "interior-deep-clean": "Interior Deep Clean",
+      "full-detail": "Full Detail",
+      "ceramic-coating": "Ceramic Coating",
+      "paint-correction": "Paint Correction",
+      "not-sure": "Not sure yet"
+    },
+    "submit": "Request my booking",
+    "submitting": "Sending...",
+    "successTitle": "Booking received",
+    "successMessage": "We'll reach out shortly to confirm your time. Thanks for choosing Onyx!",
+    "bookAnother": "Book another service",
+    "errorMessage": "Something went wrong sending your request. Please try again or call us directly.",
+    "fasterByPhone": "Faster by phone",
+    "location": "Phoenix, AZ and surrounding cities",
+    "hoursLabel": "Hours",
+    "hours": {
+      "weekdays": "Mon to Fri: 8am to 6pm",
+      "saturday": "Saturday: 8am to 4pm",
+      "sunday": "Sunday: closed"
+    },
+    "texting": "Prefer texting? Send a photo of your car to the number above and we will reply with an honest recommendation and a price."
+  },
+  "states": {
+    "loading": {
+      "badge": "Onyx Studio",
+      "title": "Preparing your experience...",
+      "subtitle": "Just a moment while we bring everything into focus."
+    },
+    "error": {
+      "badge": "Unexpected error",
+      "title": "We could not load this page right now",
+      "description": "Something interrupted loading this view. You can retry immediately or head back to the homepage.",
+      "reference": "Error ID",
+      "retry": "Try again",
+      "goHome": "Back to home",
+      "needHelp": "Need immediate assistance? Reach our crew directly:"
+    },
+    "notFound": {
+      "badge": "Error 404 · Page Not Found",
+      "title": "This route does not exist",
+      "description": "The page you are looking for may have been moved, removed, or typed incorrectly. Return home or jump straight to one of our popular sections below.",
+      "goHome": "Back to home",
+      "bookNow": "Book a detail",
+      "exploreLabel": "Quick links",
+      "quickLinks": {
+        "services": {
+          "title": "Services",
+          "desc": "Full detailing, ceramic coating & correction"
+        },
+        "pricing": {
+          "title": "Pricing",
+          "desc": "Transparent packages by vehicle size"
+        },
+        "gallery": {
+          "title": "Gallery",
+          "desc": "Real before & after Phoenix results"
+        },
+        "contact": {
+          "title": "Contact",
+          "desc": "Schedule your mobile visit in two minutes"
+        }
+      }
+    }
+  }
+}
